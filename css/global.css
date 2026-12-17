@@ -1,0 +1,184 @@
+:root {
+	--font-main: Helvetica, Arial, sans-serif;
+
+	/* Font sizes */
+	--size-025: .25rem;
+	--size-040: .375rem;
+	--size-050: .5rem;
+	--size-060: .625rem;
+	--size-075: .75rem;
+	--size-090: .875rem;
+	--size-100: 1rem;
+	--size-125: 1.25rem;
+	--size-150: 1.5rem;
+	--size-200: 2rem;
+	--size-300: 3rem;
+	--size-400: 4rem;
+	--size-600: 6rem;
+	--size-800: 8rem;
+
+	/* Line heights */
+	--leading-tight: 1.05;
+	--leading-normal: 1.3;
+	--leading-loose: 1.5;
+
+	/* Spacing */
+	--space-025: .25rem;
+	--space-050: .5rem;
+	--space-075: .75rem;
+	--space-100: 1rem;
+	--space-150: 1.5rem;
+	--space-200: 2rem;
+	--space-300: 3rem;
+	--space-400: 4rem;
+	--space-600: 6rem;
+
+	/* Base colors */
+	--text: #000000;
+	--bg: #ffffff;
+	--rule: #e9e4e7;
+
+	/* Accent palette */
+	--pink: #ffbba5;
+	--green: #00cf01;
+	--magenta: #f366ff;
+	--lime: #ceff00;
+	--purple: #531954;
+	--grey: #e9e4e7;
+	--yellow: #ffff00;
+
+	--color-love: var(--magenta);
+	--color-wealth: var(--green);
+	--color-health: var(--pink);
+	--color-protection: var(--purple);
+	--color-good-omens: var(--lime);
+	--color-wish-fulfillment: var(--yellow);
+	--color-good-fortune: var(--grey);
+
+	/* Menu hover colors, one pair per category */
+	--menu-love-hover-bg: var(--color-love);
+	--menu-love-hover-text: var(--text);
+	--menu-wealth-hover-bg: var(--color-wealth);
+	--menu-wealth-hover-text: var(--text);
+	--menu-health-hover-bg: var(--color-health);
+	--menu-health-hover-text: var(--text);
+	--menu-protection-hover-bg: var(--color-protection);
+	--menu-protection-hover-text: #ffffff;
+	--menu-good-omens-hover-bg: var(--color-good-omens);
+	--menu-good-omens-hover-text: var(--text);
+	--menu-wish-fulfillment-hover-bg: var(--color-wish-fulfillment);
+	--menu-wish-fulfillment-hover-text: var(--text);
+	--menu-good-fortune-hover-bg: var(--color-good-fortune);
+	--menu-good-fortune-hover-text: var(--text);
+
+	/* Layout */
+	--margin-outside: .75rem;
+	--margin-bottom: 3rem;
+	--header-height: 3rem;
+	--rule-width: 1px;
+	--grid-gap: 1rem;
+
+	/* Components */
+	--tag-radius: 100px;
+
+	/* Layers */
+	--z-content: 1;
+	--z-floating: 20;
+	--z-header: 100;
+	--z-menu: 110;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding-top: var(--header-height);
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font-main);
+	font-size: var(--size-100);
+	font-weight: 400;
+	line-height: var(--leading-normal);
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+ul,
+ol,
+dl,
+dd {
+	margin: 0;
+}
+
+ul,
+ol {
+	padding: 0;
+	list-style: none;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	border: 0;
+}
+
+button,
+input,
+textarea,
+select {
+	font: inherit;
+	color: inherit;
+}
+
+button {
+	background: none;
+	border: 0;
+	padding: 0;
+	cursor: pointer;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+	text-underline-offset: .15em;
+}
+
+a:hover,
+a:hover * {
+	outline: none;
+	text-decoration: none !important;
+}
+
+:focus {
+	outline: none;
+}
+
+:focus-visible {
+	outline: 2px solid var(--text);
+	outline-offset: 2px;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}

@@ -1,0 +1,116 @@
+.page-archive {
+	--bg: #000000;
+	--text: var(--green);
+}
+
+.archive {
+	padding-bottom: var(--margin-bottom);
+}
+
+.page-archive .site-header {
+	--text: var(--magenta);
+	color: var(--magenta);
+	border-bottom-color: var(--magenta);
+}
+
+.page-archive .site-header__bar {
+	background: var(--magenta);
+}
+
+.page-archive .site-menu:not([hidden]) {
+	--text: var(--bg);
+	background: var(--magenta);
+	color: var(--lime);
+}
+
+.page-archive .site-menu__item + .site-menu__item,
+.page-archive .site-menu__item:last-child {
+	border-color: var(--lime);
+}
+
+.archive__section {
+	scroll-margin-top: var(--header-height);
+}
+
+.archive .object-row {
+	border-bottom-color: var(--purple);
+}
+
+.archive .object-row:is(:hover, :focus-visible) {
+	background: var(--bg);
+	color: var(--magenta);
+}
+
+.archive .object-row__name {
+	font-size: var(--size-100);
+	font-weight: 700;
+}
+
+.archive .object-row__belief,
+.archive .object-row__region {
+	font-size: var(--size-090);
+}
+
+.archive .tag {
+	color: var(--archive-tag-color, var(--text));
+	border-color: currentColor;
+}
+
+.archive .tag--love {
+	--archive-tag-color: var(--color-love);
+}
+
+.archive .tag--wealth {
+	--archive-tag-color: var(--color-wealth);
+}
+
+.archive .tag--health {
+	--archive-tag-color: var(--color-health);
+}
+
+.archive .tag--protection {
+	--archive-tag-color: var(--color-protection);
+	/* A solid spread adds the fractional stroke without border-width rounding. */
+	box-shadow: 0 0 0 .5pt currentColor;
+	font-weight: 700;
+}
+
+.archive .tag--good-omens {
+	--archive-tag-color: var(--color-good-omens);
+}
+
+.archive .tag--wish-fulfillment {
+	--archive-tag-color: var(--color-wish-fulfillment);
+}
+
+.archive .tag--good-fortune {
+	--archive-tag-color: var(--color-good-fortune);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.archive .object-row__thumb {
+		transition: transform 220ms ease-in-out;
+	}
+
+	.archive .object-row:is(:hover, :focus-visible) .object-row__thumb {
+		transform: scale(1.25);
+	}
+}
+
+@media (min-width: 768px) {
+	.object-row {
+		display: grid;
+		grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.4fr) 5.5rem;
+		align-items: center;
+	}
+
+	.object-row__meta {
+		display: contents;
+	}
+
+	.object-row__thumb {
+		justify-self: end;
+		max-width: 5rem;
+		max-height: 6rem;
+	}
+}

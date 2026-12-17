@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>GOOD LUCK</title>
+	<link rel="icon" href="images/favicon.png" type="image/png">
+	<link rel="stylesheet" href="css/global.css">
+	<link rel="stylesheet" href="css/components.css">
+	<link rel="stylesheet" href="css/landing.css?v=header-intro-menu-size">
+</head>
+<body class="page-landing">
+	<header class="site-header">
+		<a class="site-header__identity" href="index.html">GOOD LUCK</a>
+		<button class="site-header__toggle js-menu-trigger" type="button" aria-expanded="false" aria-controls="site-menu">
+			<span class="site-header__bars" aria-hidden="true">
+				<span class="site-header__bar"></span>
+				<span class="site-header__bar"></span>
+				<span class="site-header__bar"></span>
+			</span>
+			<span class="site-header__toggle-label visually-hidden">Open menu</span>
+		</button>
+		<p class="site-header__intro">GOOD LUCK is an evolving online archive of lucky objects from different cultures, illustrated and designed by Amber Cao. It explores how people attach invisible beliefs to ordinary things, uncovers unexpected connections between them, and invites visitors to discover something by chance. The funny thing is, the objects are real, but their luck is something we made up. And we've come up with remarkably inventive ways of doing so. Feel free to look around and find a little luck of your own. Have a lucky object to share, a question, or just something to say? Get in touch at ambercao703@gmail.com.</p>
+	</header>
+
+	<nav class="site-menu" id="site-menu" aria-label="Fortune tags" hidden>
+		<ul class="site-menu__list">
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--love" href="archive.html#love">LOVE</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--wealth" href="archive.html#wealth">WEALTH</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--health" href="archive.html#health">HEALTH</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--protection" href="archive.html#protection">PROTECTION</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--good-omens" href="archive.html#good-omens">GOOD OMENS</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--wish-fulfillment" href="archive.html#wish-fulfillment">WISH FULFILLMENT</a>
+			</li>
+			<li class="site-menu__item">
+				<a class="site-menu__link site-menu__link--good-fortune" href="archive.html#good-fortune">GOOD FORTUNE</a>
+			</li>
+		</ul>
+	</nav>
+
+	<main class="landing">
+		<h1 class="visually-hidden">Good Luck</h1>
+		<div class="landing__stage js-floating-stage" aria-label="Random lucky objects"></div>
+		<button class="lucky-button landing__shuffle js-shuffle" type="button" aria-label="Shuffle">
+			<img class="lucky-button__image" src="images/tryyourluck.png" width="1829" height="2048" alt="">
+			<span class="landing__title" aria-hidden="true">Shuffle</span>
+		</button>
+	</main>
+
+	<script src="js/objects.js?v=full-entries"></script>
+	<script src="js/global.js?v=random-lucky"></script>
+	<script src="js/landing.js?v=steady-drift"></script>
+</body>
+</html>

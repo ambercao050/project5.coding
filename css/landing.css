@@ -1,0 +1,114 @@
+.page-landing {
+	--bg: #000000;
+	--text: var(--magenta);
+	min-height: 100dvh;
+	overflow: hidden;
+}
+
+.page-landing .site-menu:not([hidden]) {
+	background: var(--magenta);
+	color: var(--lime);
+}
+
+.page-landing .site-menu__item + .site-menu__item,
+.page-landing .site-menu__item:last-child {
+	border-color: var(--lime);
+}
+
+.site-header__intro {
+	display: none;
+	position: absolute;
+	top: calc(100% + var(--rule-width));
+	inset-inline: 0;
+	max-height: calc(100dvh - var(--header-height));
+	overflow-y: auto;
+	padding: var(--space-025) var(--margin-outside);
+	background: var(--green);
+	color: var(--bg);
+	font-size: var(--size-090);
+	line-height: var(--leading-tight);
+	text-align: left;
+}
+
+.page-landing .site-header:not(:has(.site-header__toggle[aria-expanded="true"])):has(.site-header__identity:focus-visible) .site-header__intro {
+	display: block;
+}
+
+@media (hover: hover) {
+	.page-landing .site-header:hover:not(:has(.site-header__toggle[aria-expanded="true"])) .site-header__intro {
+		display: block;
+	}
+}
+
+.landing {
+	position: fixed;
+	top: var(--header-height);
+	right: 0;
+	bottom: 0;
+	left: 0;
+	overflow: hidden;
+	background: var(--bg);
+}
+
+.landing__stage {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	isolation: isolate;
+}
+
+.floating-object {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: block;
+	width: calc(100vw / 3);
+	touch-action: none;
+	user-select: none;
+	cursor: grab;
+	will-change: transform;
+}
+
+.floating-object.is-dragging {
+	cursor: grabbing;
+}
+
+.floating-object__image {
+	display: block;
+	width: 100%;
+	height: auto;
+	pointer-events: none;
+}
+
+.landing__title {
+	position: absolute;
+	z-index: 1;
+	left: 50%;
+	bottom: calc(100% + var(--space-025));
+	display: block;
+	width: max-content;
+	max-width: max(100%, 8rem);
+	padding: var(--space-025) var(--space-050);
+	background: var(--bg);
+	color: var(--green);
+	font-size: var(--size-090);
+	line-height: 1;
+	text-align: center;
+	opacity: 0;
+	pointer-events: none;
+	transform: translateX(-50%);
+}
+
+.floating-object .landing__title {
+	top: 50%;
+	bottom: auto;
+	transform: translate(-50%, -50%);
+}
+
+.floating-object.is-hovered .landing__title,
+.floating-object:focus-visible .landing__title,
+.floating-object.is-dragging .landing__title,
+.landing__shuffle:hover .landing__title,
+.landing__shuffle:focus-visible .landing__title {
+	opacity: 1;
+}
